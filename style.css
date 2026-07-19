@@ -1,0 +1,391 @@
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #00d9ff;
+  height: 80px;
+  position: relative;
+}
+
+.nav-logo {
+  position: absolute;
+  left: 40px;
+}
+
+.nav-logo h1 {
+  margin: 0;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.nav-login {
+  position: absolute;
+  right: 40px;
+}
+
+.btn-login {
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  background: white;
+}
+
+.hero-text h3 {
+  color: gray;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  margin: 10px 0;
+}
+
+.hero-text span {
+  color: #00b4d8;
+}
+
+.hero-text h2 {
+  color: #555;
+}
+
+.hero-text p {
+  max-width: 500px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.btn-primary {
+  background: #00b4d8;
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+.btn-outline {
+  border: 2px solid #00b4d8;
+  color: #00b4d8;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+}
+
+.hero-img {
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* About Section */
+.about-section {
+  padding: 80px;
+  text-align: center;
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Skills Section */
+.skills-section {
+  background: white;
+  padding: 80px;
+  text-align: center;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.skill-card {
+  background: #00d9ff;
+  padding: 30px;
+  width: 200px;
+  border-radius: 15px;
+}
+
+/* Music Section */
+.music-section {
+  padding: 80px;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.music-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.music-card {
+  background: white;
+  width: 250px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 50px;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-input,
+.form-textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+.btn-submit {
+  padding: 15px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Modal Login */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h2 {
+  text-align: center;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.btn-modal-login {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.btn-modal-close {
+  width: 100%;
+  padding: 10px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Notification */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  display: none;
+  z-index: 2000;
+}
+
+/* Media Queries (Responsive) */
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column !important;
+    height: auto !important;
+    padding: 20px !important;
+    gap: 15px;
+  }
+  .nav-logo,
+  .nav-login {
+    position: static !important;
+  }
+
+  /* Hero */
+  .hero {
+    flex-direction: column !important;
+    text-align: center;
+    padding: 40px 20px !important;
+  }
+  .hero-text h1 {
+    font-size: 35px !important;
+  }
+  .hero-text h2 {
+    font-size: 20px !important;
+  }
+  .hero-img {
+    width: 250px !important;
+    margin-top: 30px;
+  }
+
+  /* Sections Padding */
+  .about-section,
+  .skills-section,
+  .music-section,
+  .contact-section {
+    padding: 40px 20px !important;
+  }
+
+  .contact-form {
+    width: 100% !important;
+  }
+
+  /* Modal Login */
+  .modal-content {
+    width: 90% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 28px !important;
+  }
+  .hero-text h2 {
+    font-size: 18px !important;
+  }
+  .hero-text p {
+    font-size: 14px !important;
+  }
+  .nav-menu a {
+    font-size: 14px !important;
+  }
+}
+
+/* Tambahan Styling Form Kontak & Label */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 8px;
+}
+
+.input-group label {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Styling Status Pesan (Manipulasi DOM) */
+#status-message {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  display: none; /* Tersembunyi secara default */
+}
+
+.status-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  display: block;
+}
+
+.status-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  display: block;
+}

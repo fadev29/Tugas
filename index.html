@@ -1,121 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portofolio Reza Arab</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body style="margin: 0; font-family: Arial, sans-serif; background-color: #f5f5f5">
+  <body>
     <!-- Navbar -->
-    <nav
-      style="
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background-color: #00d9ff;
-        height: 80px;
-        position: relative;
-      "
-    >
+    <nav class="navbar">
       <!-- Logo -->
-      <div style="position: absolute; left: 40px">
-        <h1 style="margin: 0">Portofolio</h1>
+      <div class="nav-logo">
+        <h1>Portofolio</h1>
       </div>
 
       <!-- Menu -->
-      <div style="display: flex; gap: 30px">
-        <a href="#home" style="text-decoration: none; color: black; font-weight: bold">Home</a>
-        <a href="#about" style="text-decoration: none; color: black; font-weight: bold">About</a>
-        <a href="#skills" style="text-decoration: none; color: black; font-weight: bold">Skills</a>
-        <a href="#music" style="text-decoration: none; color: black; font-weight: bold"> Music </a>
-        <a href="#contact" style="text-decoration: none; color: black; font-weight: bold">Contact</a>
+      <div class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#music">Music</a>
+        <a href="#contact">Contact</a>
       </div>
 
       <!-- Login -->
-      <div style="position: absolute; right: 40px">
-        <a
-          href="#"
-          onclick="openLogin()"
-          style="
-            background-color: blue;
-            color: white;
-            text-decoration: none;
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-weight: bold;
-          "
-        >
-          Login
-        </a>
+      <div class="nav-login">
+        <a href="#" onclick="openLogin()" class="btn-login">Login</a>
       </div>
     </nav>
 
     <!-- Hero -->
-    <section
-      id="home"
-      style="display: flex; justify-content: space-between; align-items: center; padding: 80px; background: white"
-    >
+    <section id="home" class="hero">
       <!-- Kiri -->
-      <div>
-        <h3 style="color: gray">Hello 👋</h3>
-
-        <h1 style="font-size: 50px; margin: 10px 0">Saya <span style="color: #00b4d8">Reza Arab Oktavian</span></h1>
-
-        <h2 style="color: #555">Content Creator • Entrepreneur • Music Producer</h2>
-
-        <p style="max-width: 500px; line-height: 1.8; color: #666">
+      <div class="hero-text">
+        <h3>Hello 👋</h3>
+        <h1>Saya <span>Reza Arab Oktavian</span></h1>
+        <h2>Content Creator • Entrepreneur • Music Producer</h2>
+        <p>
           Saya adalah seorang content creator, entrepreneur, dan music producer yang aktif membangun berbagai bisnis
           digital serta konten kreatif di Indonesia.
         </p>
-
-        <div style="margin-top: 30px">
-          <a
-            href="#"
-            style="
-              background: #00b4d8;
-              color: white;
-              text-decoration: none;
-              padding: 15px 30px;
-              border-radius: 10px;
-              margin-right: 10px;
-            "
-          >
-            Hire Me
-          </a>
-
-          <a
-            href="#"
-            style="
-              border: 2px solid #00b4d8;
-              color: #00b4d8;
-              text-decoration: none;
-              padding: 15px 30px;
-              border-radius: 10px;
-            "
-          >
-            Download CV
-          </a>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary">Hire Me</a>
+          <a href="#" class="btn-outline">Download CV</a>
         </div>
       </div>
 
       <!-- Kanan -->
-      <div>
-        <img
-          src="/Tugas/rezaarab.png"
-          alt="Reza Arab"
-          height="350"
-          width="350"
-          style="border-radius: 50%; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2)"
-        />
+      <div class="hero-image-container">
+        <img src="/Tugas/rezaarab.png" alt="Reza Arab" class="hero-img" />
       </div>
     </section>
 
     <!-- About -->
-    <section id="about" style="padding: 80px; text-align: center">
+    <section id="about" class="about-section">
       <h1>About Me</h1>
-
-      <p style="max-width: 800px; margin: auto; line-height: 1.8; color: #555">
+      <p>
         Reza Arab merupakan seorang kreator konten dan entrepreneur Indonesia yang dikenal aktif di dunia digital dan
         industri musik. Dengan pengalaman di berbagai bidang, ia terus mengembangkan inovasi serta bisnis berbasis
         teknologi dan kreativitas.
@@ -123,109 +65,52 @@
     </section>
 
     <!-- Skills -->
-    <section id="skills" style="background: white; padding: 80px; text-align: center">
+    <section id="skills" class="skills-section">
       <h1>Skills</h1>
-
-      <div style="display: flex; justify-content: center; gap: 30px; margin-top: 40px; flex-wrap: wrap">
-        <div style="background: #00d9ff; padding: 30px; width: 200px; border-radius: 15px">
+      <div class="skills-container">
+        <div class="skill-card">
           <h2>Content Creation</h2>
         </div>
-
-        <div style="background: #00d9ff; padding: 30px; width: 200px; border-radius: 15px">
+        <div class="skill-card">
           <h2>Business</h2>
         </div>
-
-        <div style="background: #00d9ff; padding: 30px; width: 200px; border-radius: 15px">
+        <div class="skill-card">
           <h2>Music Production</h2>
         </div>
       </div>
     </section>
 
     <!-- Karya Musik -->
-    <section id="music" style="padding: 80px; text-align: center; background-color: #f8f9fa">
+    <section id="music" class="music-section">
       <h1>Karya Musik</h1>
       <p>Beberapa karya musik populer yang pernah dibuat bersama Weird Genius.</p>
-
-      <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 40px">
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+      <div class="music-container">
+        <div class="music-card">
           <h2>Lathi</h2>
           <p>Lagu yang viral secara global dengan sentuhan EDM dan unsur budaya Jawa.</p>
           <p><strong>2020</strong></p>
         </div>
-
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+        <div class="music-card">
           <h2>Hush</h2>
           <p>Kolaborasi internasional bersama Yellow Claw dan Reikko.</p>
           <p><strong>2020</strong></p>
         </div>
-
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+        <div class="music-card">
           <h2>All In</h2>
           <p>Lagu kolaborasi untuk game League of Legends: Wild Rift.</p>
           <p><strong>2020</strong></p>
         </div>
-
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+        <div class="music-card">
           <h2>Last Summer</h2>
           <p>Kolaborasi bersama Tokyo Machine dan Lights.</p>
           <p><strong>2021</strong></p>
         </div>
-
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+        <div class="music-card">
           <h2>Future Ghost</h2>
           <p>Kolaborasi bersama Violette Wautier dengan nuansa EDM modern.</p>
           <p><strong>2021</strong></p>
         </div>
-
-        <div
-          style="
-            background: white;
-            width: 250px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-          "
-        >
+        <div class="music-card">
           <h2>Lonely</h2>
           <p>Kolaborasi bersama Yellow Claw dan Novia Bachmid.</p>
           <p><strong>2022</strong></p>
@@ -234,222 +119,57 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" style="padding: 50px; text-align: center">
+    <section id="contact" class="contact-section">
       <h1>Contact Me</h1>
       <p>Silakan hubungi saya melalui form di bawah ini.</p>
 
-      <form
-        id="contactForm"
-        style="max-width: 500px; margin: 30px auto; display: flex; flex-direction: column; gap: 15px"
-      >
-        <input
-          type="text"
-          id="nama"
-          placeholder="Nama Lengkap"
-          required
-          style="padding: 15px; border: 1px solid #ccc; border-radius: 10px; font-size: 16px"
-        />
+      <form id="contactForm" class="contact-form">
+        <!-- Tambahan Label sesuai instruksi -->
+        <div class="input-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama" required class="form-input" />
+        </div>
 
-        <input
-          type="email"
-          id="email"
-          placeholder="Email"
-          required
-          style="padding: 15px; border: 1px solid #ccc; border-radius: 10px; font-size: 16px"
-        />
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="contoh@email.com" required class="form-input" />
+        </div>
 
-        <input
-          type="text"
-          id="subjek"
-          placeholder="Subjek"
-          style="padding: 15px; border: 1px solid #ccc; border-radius: 10px; font-size: 16px"
-        />
+        <div class="input-group">
+          <label for="subjek">Subjek</label>
+          <input type="text" id="subjek" placeholder="Perihal" required class="form-input" />
+        </div>
 
-        <textarea
-          placeholder="Tulis pesan Anda..."
-          id="pesan"
-          rows="6"
-          required
-          style="padding: 15px; border: 1px solid #ccc; border-radius: 10px; font-size: 16px; resize: vertical"
-        ></textarea>
+        <div class="input-group">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" placeholder="Tulis pesan Anda..." rows="6" required class="form-textarea"></textarea>
+        </div>
 
-        <button
-          type="submit"
-          style="
-            padding: 15px;
-            background-color: blue;
-            color: white;
-            border: none;
-            border-radius: 10px;
-            font-size: 16px;
-            cursor: pointer;
-          "
-        >
-          Kirim Pesan
-        </button>
+        <button type="submit" id="btn-submit" class="btn-submit">Kirim Pesan</button>
       </form>
+
+      <!-- Elemen penampung balasan sesuai instruksi -->
+      <div id="status-message"></div>
     </section>
 
     <!-- Footer -->
-    <footer style="background: #111; color: white; text-align: center; padding: 20px">
-      © 2026 Portofolio Reza Arab Oktavian
-    </footer>
+    <footer class="footer">© 2026 Portofolio Reza Arab Oktavian</footer>
 
     <!-- Modal Login -->
-    <div
-      id="loginModal"
-      style="
-        display: none;
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(0, 0, 0, 0.5);
-        justify-content: center;
-        align-items: center;
-        z-index: 1000;
-      "
-    >
-      <div
-        style="
-          background: white;
-          padding: 30px;
-          border-radius: 10px;
-          width: 300px;
-          box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-        "
-      >
-        <h2 style="text-align: center">Login</h2>
-
-        <input
-          id="username"
-          type="text"
-          placeholder="Username"
-          style="width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box"
-        />
-
-        <input
-          id="password"
-          type="password"
-          placeholder="Password"
-          style="width: 100%; padding: 10px; margin-bottom: 20px; box-sizing: border-box"
-        />
-
-        <button
-          onclick="login()"
-          style="
-            width: 100%;
-            padding: 10px;
-            background: blue;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-          "
-        >
-          Login
-        </button>
-
-        <button
-          onclick="closeLogin()"
-          style="
-            width: 100%;
-            padding: 10px;
-            margin-top: 10px;
-            background: red;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-          "
-        >
-          Tutup
-        </button>
+    <div id="loginModal" class="modal">
+      <div class="modal-content">
+        <h2>Login</h2>
+        <input id="username" type="text" placeholder="Username" class="modal-input" />
+        <input id="password" type="password" placeholder="Password" class="modal-input" />
+        <button onclick="login()" class="btn-modal-login">Login</button>
+        <button onclick="closeLogin()" class="btn-modal-close">Tutup</button>
       </div>
     </div>
 
     <!-- Notifikasi -->
-    <div
-      id="notification"
-      style="
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        background: green;
-        color: white;
-        padding: 15px 25px;
-        border-radius: 10px;
-        display: none;
-        z-index: 2000;
-      "
-    ></div>
+    <div id="notification" class="notification"></div>
 
-    <script>
-      function showNotification(message, color = "green") {
-        const notif = document.getElementById("notification");
-
-        notif.innerText = message;
-        notif.style.backgroundColor = color;
-        notif.style.display = "block";
-
-        setTimeout(() => {
-          notif.style.display = "none";
-        }, 3000);
-      }
-
-      function openLogin() {
-        document.getElementById("loginModal").style.display = "flex";
-      }
-
-      function closeLogin() {
-        document.getElementById("loginModal").style.display = "none";
-      }
-
-      function login() {
-        const username = document.getElementById("username").value.trim();
-        const password = document.getElementById("password").value.trim();
-
-        if (username === "" || password === "") {
-          showNotification("Username dan Password wajib diisi!", "orange");
-          return;
-        }
-
-        if (username === "fachri" && password === "123") {
-          showNotification("Login berhasil!", "green");
-          closeLogin();
-        } else {
-          showNotification("Username atau Password salah!", "red");
-        }
-      }
-
-      const contactForm = document.getElementById("contactForm");
-
-      contactForm.addEventListener("submit", function (e) {
-        e.preventDefault();
-
-        const nama = document.getElementById("nama").value;
-        const email = document.getElementById("email").value;
-        const pesan = document.getElementById("pesan").value;
-
-        if (!nama || !email || !pesan) {
-          showNotification("Semua field wajib diisi!", "orange");
-          return;
-        }
-
-        showNotification(`Terima kasih ${nama}, pesan Anda berhasil dikirim!`, "green");
-
-        this.reset();
-      });
-
-      // Tutup modal jika klik area luar
-      window.onclick = function (event) {
-        const modal = document.getElementById("loginModal");
-
-        if (event.target === modal) {
-          closeLogin();
-        }
-      };
-    </script>
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
   </body>
 </html>
